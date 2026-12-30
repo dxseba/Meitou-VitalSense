@@ -1,0 +1,418 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Vital Sense highlight"
+msgstr "Подсветка Vital Sense"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Enable all Vital Sense overlays and tint behavior"
+msgstr "Включите все оверлеи Vital Sense и оттенки поведения"
+
+msgid "Always on"
+msgstr "Всегда включено"
+
+msgid "Show the markers without holding the Highlight key (Alt) or the mod's own key."
+msgstr "Покажите маркеры, не удерживая клавишу Highlight (Alt) или собственный ключ мода."
+
+msgid "Max highlight distance"
+msgstr "Макс показывает расстояние"
+
+msgid "Maximum horizontal distance from camera center for highlights"
+msgstr "Максимальное горизонтальное расстояние от центра камеры для основных моментов"
+
+msgid "Max markers"
+msgstr "Макс Маркер"
+
+msgid "How many markers can be on screen at once; the nearest to the camera centre get them first"
+msgstr "Сколько маркеров может быть на экране одновременно; ближайшие к центру камеры получают их первыми"
+
+msgid "Show text"
+msgstr "Показать текст"
+
+msgid "Render short state labels such as ZZ and DY"
+msgstr "Короткие государственные этикетки, такие как ZZ и DY"
+
+msgid "Show unconscious"
+msgstr "Показать бессознательное"
+
+msgid "Show markers for unconscious targets"
+msgstr "Показать маркеры для неосознанных целей"
+
+msgid "Show recovery coma"
+msgstr "Показать восстановление комы"
+
+msgid "Show markers for recovery coma targets"
+msgstr "Показать маркеры для целей восстановления комы"
+
+msgid "Show dying"
+msgstr "Умирающий"
+
+msgid "Show markers for dying targets"
+msgstr "Показать маркеры умирающих целей"
+
+msgid "Show playing dead"
+msgstr "Шоу мертвецов"
+
+msgid "Show markers for playing dead targets"
+msgstr "Показать маркеры для игры в мертвые мишени"
+
+msgid "Show dead"
+msgstr "Погибший"
+
+msgid "Show markers for dead targets"
+msgstr "Показать маркеры для мертвых целей"
+
+msgid "State marker height offset (cm)"
+msgstr "Смещение высоты по государственным маркерам (см)"
+
+msgid "Raise state text and icons above their usual position. A bounty symbol shown beside them moves with them. "
+msgstr "Поднимите государственный текст и иконки выше их обычного положения. Символ щедрости, показанный рядом с ними, движется вместе с ними. "
+
+msgid "Set to 0 for the usual position."
+msgstr "Установите 0 для обычной позиции."
+
+msgid "Show bounty symbol"
+msgstr "Показать символ Bounty"
+
+msgid "Render bounty symbol text using tier colors"
+msgstr "Текст символа щедрости с использованием цветов яруса"
+
+msgid "Show live bounty symbol"
+msgstr "Показать символ live bounty"
+
+msgid "Render bounty symbols for non-downed on-screen bounty targets"
+msgstr "Render bounty symbols for non-downed on-screen bounty targets (недоступная ссылка — история)."
+
+msgid "Live symbol anchor offset"
+msgstr "Живой символ якорный смещение"
+
+msgid "Vertical world-anchor offset for live bounty symbols"
+msgstr "Вертикальное смещение якоря мира для символов live bounty"
+
+msgid "Enable character tint"
+msgstr "Включите характерный оттенок"
+
+msgid "Tint resolved characters in addition to marker overlays"
+msgstr "Разрешенные символы Tint в дополнение к наложениям маркеров"
+
+msgid "Tint squad"
+msgstr "Тинт-отряд"
+
+msgid "Tint conscious squadmates when character tint is enabled"
+msgstr "Сознательные товарищи по команде, когда включен оттенок персонажа"
+
+msgid "Tint bounty targets"
+msgstr "мишени Tint Bounty"
+
+msgid "Characters with a bounty are tinted in the colour of their bounty tier, like the $ symbol; "
+msgstr "Персонажи с наградой окрашены в цвет своего уровня наград, как символ $; "
+
+msgid "Force depth override"
+msgstr "Глубина силы отменяется"
+
+msgid "Force tint to render through depth when supported by the shader"
+msgstr "Силовой оттенок для рендеринга через глубину при поддержке шейдера"
+
+msgid "Show icons"
+msgstr "Показывать значки"
+
+msgid "Render icon widgets for KO states"
+msgstr "Render icon widgets для государств KO"
+
+msgid "Unconscious text size"
+msgstr "Бессознательный размер текста"
+
+msgid "Font height for the unconscious label"
+msgstr "Высота шрифта для бессознательного ярлыка"
+
+msgid "Text sizes"
+msgstr "Размеры текста"
+
+msgid "Recovery coma text size"
+msgstr "Восстановление комы размер текста"
+
+msgid "Font height for the recovery coma label"
+msgstr "Высота шрифта для этикетки восстановительной комы"
+
+msgid "Dying text size"
+msgstr "Умирающий размер текста"
+
+msgid "Font height for the dying label"
+msgstr "Высота шрифта для умирающей этикетки"
+
+msgid "Playing dead text size"
+msgstr "Размер мертвого текста"
+
+msgid "Font height for the playing dead label"
+msgstr "Высота шрифта для игрального мертвого лейбла"
+
+msgid "Dead text size"
+msgstr "Размер мертвого текста"
+
+msgid "Font height for the dead label"
+msgstr "Высота шрифта для мертвой этикетки"
+
+msgid "Update interval"
+msgstr "Обновление интервала"
+
+msgid "KO target refresh interval in milliseconds"
+msgstr "KO целевой интервал обновления в миллисекундах"
+
+msgid "Show bounty glow"
+msgstr "Показать щедрость свечение"
+
+msgid "Render bounty glow behind eligible targets"
+msgstr "Премия Рендера светится за подходящими целями"
+
+msgid "Bounty symbol"
+msgstr "Символ щедрости"
+
+msgid "Short bounty symbol text such as $ or B"
+msgstr "Короткий текст символа щедрости, такой как $ или B"
+
+msgid "Bounty symbol size"
+msgstr "Размер символа Bounty"
+
+msgid "Base font height for the bounty symbol"
+msgstr "Высота базового шрифта для символа Bounty"
+
+msgid "Bounty symbol position"
+msgstr "Позиция символа премии"
+
+msgid "Choose whether the bounty symbol renders before the state icon or before the state text"
+msgstr "Выберите, отображается ли символ щедрости перед государственной иконой или перед государственным текстом."
+
+msgid "Before state icon"
+msgstr "Перед государственной иконой"
+
+msgid "Before state text"
+msgstr "Перед государственным текстом"
+
+msgid "Text outline"
+msgstr "Текстовый план"
+
+msgid "A dark outline round the state text and the bounty symbol."
+msgstr "Темный контур вокруг государственного текста и символа щедрости."
+
+msgid "Unconscious text"
+msgstr "Бессознательный текст"
+
+msgid "Short label for the unconscious marker"
+msgstr "Короткая метка для бессознательного маркера"
+
+msgid "State texts"
+msgstr "Государственные тексты"
+
+msgid "Recovery coma text"
+msgstr "Восстановление текста комы"
+
+msgid "Short label for the recovery coma marker"
+msgstr "Короткая этикетка для маркера восстановления комы"
+
+msgid "Dying text"
+msgstr "Умирающий текст"
+
+msgid "Short label for the dying marker"
+msgstr "Короткая этикетка для умирающего маркера"
+
+msgid "Playing dead text"
+msgstr "Играть в Dead Text"
+
+msgid "Short label for the playing dead marker"
+msgstr "Оригинальное название: The Playing Dead Marker"
+
+msgid "Dead text"
+msgstr "Мёртвый текст"
+
+msgid "Short label for the dead marker"
+msgstr "Короткая этикетка для мертвого маркера"
+
+msgid "Enemy color"
+msgstr "Цвет врага"
+
+msgid "Relation color used for enemy markers and tint"
+msgstr "Цвет связи используется для вражеских маркеров и оттенков"
+
+msgid "Colours"
+msgstr "Цвета"
+
+msgid "Ally color"
+msgstr "Окраска Ally"
+
+msgid "Relation color used for ally markers and tint"
+msgstr "Цвет отношения используется для маркеров союзников и оттенка"
+
+msgid "Neutral color"
+msgstr "Нейтральный цвет"
+
+msgid "Relation color used for neutral markers and tint"
+msgstr "Цвета, используемые для нейтральных маркеров и оттенков"
+
+msgid "Squad color"
+msgstr "Цвет отряда"
+
+msgid "Relation color used for squad markers and tint"
+msgstr "Цвет связи, используемый для маркеров отряда и оттенка"
+
+msgid "Bounty trivial max"
+msgstr "Баунти тривиальный макс"
+
+msgid "Upper bound for the trivial bounty tier"
+msgstr "Верхняя граница для тривиального уровня щедрости"
+
+msgid "Bounty tiers"
+msgstr "Баунти-ярусы"
+
+msgid "Bounty low max"
+msgstr "Низкий max"
+
+msgid "Upper bound for the low bounty tier"
+msgstr "Верхняя граница для низкого уровня щедрости"
+
+msgid "Bounty modest max"
+msgstr "Благотворительность max"
+
+msgid "Upper bound for the modest bounty tier"
+msgstr "Верхняя граница для скромного уровня щедрости"
+
+msgid "Bounty notable max"
+msgstr "Баунти примечательный max"
+
+msgid "Upper bound for the notable bounty tier"
+msgstr "Верхняя граница для известного уровня щедрости"
+
+msgid "Bounty high value max"
+msgstr "Высокое значение Bounty max"
+
+msgid "Upper bound for the high-value bounty tier"
+msgstr "Верхняя граница для высокоценного уровня щедрости"
+
+msgid "Bounty elite max"
+msgstr "Благотворительная элита max"
+
+msgid "Upper bound for the elite bounty tier"
+msgstr "Верхняя граница для элитного уровня щедрости"
+
+msgid "Bounty trivial color"
+msgstr "Баунти тривиальный цвет"
+
+msgid "Bounty symbol text color for the trivial tier; Mod Hub edits RGB only"
+msgstr "Цвет текста символа Bounty для тривиального уровня; Mod Hub редактирует только RGB"
+
+msgid "Bounty low color"
+msgstr "Низкий цвет награды"
+
+msgid "Bounty symbol text color for the low tier; Mod Hub edits RGB only"
+msgstr "Цвет текста символа Bounty для низкого уровня; Mod Hub редактирует только RGB"
+
+msgid "Bounty modest color"
+msgstr "Скромный цвет Bounty"
+
+msgid "Bounty symbol text color for the modest tier; Mod Hub edits RGB only"
+msgstr "Цвет текста символа Bounty для скромного уровня; Mod Hub редактирует только RGB"
+
+msgid "Bounty notable color"
+msgstr "Примечательный цвет Bounty"
+
+msgid "Bounty symbol text color for the notable tier; Mod Hub edits RGB only"
+msgstr "Цвет текста символа Bounty для примечательного уровня; Mod Hub редактирует только RGB"
+
+msgid "Bounty high value color"
+msgstr "Цвет высокой ценности Bounty"
+
+msgid "Bounty symbol text color for the high-value tier; Mod Hub edits RGB only"
+msgstr "Цвет текста символа Bounty для высокоценного уровня; Mod Hub редактирует только RGB"
+
+msgid "Bounty elite color"
+msgstr "Элитный цвет Bounty"
+
+msgid "Bounty symbol text color for the elite tier; Mod Hub edits RGB only"
+msgstr "Цвет текста символа Bounty для элитного уровня; Mod Hub редактирует только RGB"
+
+msgid "Bounty legendary color"
+msgstr "Легендарный цвет Bounty"
+
+msgid "Bounty symbol text color for the legendary tier; Mod Hub edits RGB only"
+msgstr "Цвет текста символа Bounty для легендарного уровня; Mod Hub редактирует только RGB"
+
+msgid "Unconscious icon texture"
+msgstr "Бессознательная текстура иконы"
+
+msgid "Short path for the unconscious icon texture"
+msgstr "Короткий путь к бессознательной текстуре иконы"
+
+msgid "Icons"
+msgstr "Иконы"
+
+msgid "Recovery coma icon texture"
+msgstr "Восстановление текста иконки комы"
+
+msgid "Short path for the recovery coma icon texture"
+msgstr "Короткий путь к восстановлению текстуры иконок комы"
+
+msgid "Dying icon texture"
+msgstr "Умирающая текстура иконы"
+
+msgid "Short path for the dying icon texture"
+msgstr "Короткий путь к умирающей текстуре иконы"
+
+msgid "Playing dead icon texture"
+msgstr "Играть в Dead Icon Texture"
+
+msgid "Short path for the playing dead icon texture"
+msgstr "Короткий путь к текстуре мертвых иконок"
+
+msgid "Dead icon texture"
+msgstr "Текстуры Dead icon"
+
+msgid "Short path for the dead icon texture"
+msgstr "Короткий путь к текстуре мертвых икон"
+
+msgid "Unconscious icon size"
+msgstr "Бессознательный размер иконки"
+
+msgid "Pixel size for the unconscious icon"
+msgstr "Размер пикселя для бессознательного значка"
+
+msgid "Recovery coma icon size"
+msgstr "Размер иконки Recovery Coma"
+
+msgid "Pixel size for the recovery coma icon"
+msgstr "Размер пикселя для иконки восстановления комы"
+
+msgid "Dying icon size"
+msgstr "Размер умирающей иконы"
+
+msgid "Pixel size for the dying icon"
+msgstr "Размер пикселя для умирающей иконки"
+
+msgid "Playing dead icon size"
+msgstr "Размер мертвой иконки"
+
+msgid "Pixel size for the playing dead icon"
+msgstr "Размер пикселя для игральной мертвой иконки"
+
+msgid "Dead icon size"
+msgstr "Размер иконки Dead"
+
+msgid "Pixel size for the dead icon"
+msgstr "Размер пикселя для мертвой иконки"
+
+msgid "Debug diagnostics"
+msgstr "Диагностика отладчиков"
+
+msgid "Enable extra runtime diagnostics"
+msgstr "Включить дополнительную диагностику"
+
+msgid "Debug"
+msgstr "отладка"
+
+msgid "Debug texture info"
+msgstr "Информация о текстуре Debug"
+
+msgid "Log custom icon texture resolution details"
+msgstr "Лог пользовательских иконок разрешение текстовых деталей"

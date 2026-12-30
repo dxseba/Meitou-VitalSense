@@ -20,6 +20,7 @@ public sealed class VitalSenseMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         string? original = OriginalFolder.Find(context);
         if (original is not null) context.AddTranslations("vital_sense", original);
 
