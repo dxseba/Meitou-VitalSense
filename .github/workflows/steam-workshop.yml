@@ -1,0 +1,35 @@
+name: Steam Workshop
+run-name: Workshop release ${{ github.event.release.id }}
+on:
+  release:
+    types: [published]
+permissions:
+  contents: read
+jobs:
+  queue:
+    if: github.repository_owner == 'dxseba' && github.event.release.author.login == 'dxseba' && !github.event.release.prerelease
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate stable release for the local Steam publisher
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ITEM: "3844431141"
+          RELEASE_ID: ${{ github.event.release.id }}
+        run: |
+          set -euo pipefail
+          # Attach workshop.zip (contents at root) and <repository>-source.zip before publishing the draft.
+          gh api "repos/$GITHUB_REPOSITORY/releases/$RELEASE_ID" > release.json
+          python3 - <<'PY'
+          import json, os, re
+          r = json.load(open("release.json"))
+          repo = os.environ["GITHUB_REPOSITORY"].split("/")[-1]
+          if not re.fullmatch(r"v\d+\.\d+\.\d+(?:\.\d+)?", r["tag_name"]) or not (r["body"] or "").strip():
+              raise SystemExit("Use vX.Y.Z and provide Workshop change notes.")
+          for name in ("workshop.zip", repo+"-source.zip"):
+              a = next((x for x in r["assets"] if x["name"] == name), None)
+              if not a or not a["size"] or a["state"] != "uploaded" or not re.fullmatch("sha256:[a-f0-9]{64}", a.get("digest") or ""):
+                  raise SystemExit("Attach "+name+" to the release and rerun this job.")
+              print(name, a["digest"])
+          print("Queued for local Steam upload to Workshop", os.environ["ITEM"])
+          PY
